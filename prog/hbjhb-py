@@ -1,0 +1,1 @@
+print('Sinu kehamassiindeks on ' + str(round(float(input('Sisesta oma kaal (kg): ')) /(float(input('Sisesta oma pikkus (cm): ')) / 100) ** 2, 1)))
